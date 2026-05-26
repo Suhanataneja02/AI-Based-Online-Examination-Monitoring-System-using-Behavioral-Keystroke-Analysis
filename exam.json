@@ -1,0 +1,425 @@
+{
+    "rosterEndpoint": "",
+    "exams": [
+        {
+            "examCategory": "CYBERSECURITY",
+            "examTitle": "CYBERSECURITY PROFESSIONAL CORE ASSESSMENT (30 MCQ)",
+            "examType": "mcq",
+            "durationMinutes": 30,
+            "examPassword": "admin123",
+            "releaseTime": "2026-05-26T17:15:00+05:30",
+            "questions": [
+                {
+                    "text": "Which layer of the OSI model does a router primarily operate on, and what is its primary protocol unit called?",
+                    "options": [
+                        "Layer 2 (Data Link) - Frames",
+                        "Layer 3 (Network) - Packets",
+                        "Layer 4 (Transport) - Segments",
+                        "Layer 7 (Application) - Messages"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What is the primary defense against SQL Injection (SQLi) vulnerabilities in application query interfaces?",
+                    "options": [
+                        "Context-aware output character encoding",
+                        "Prepared statements with parameterized queries",
+                        "Deploying a standard Web Application Firewall (WAF)",
+                        "Limiting the maximum length of user query strings"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which of the following encryption algorithms is classified as asymmetric, and utilizes prime number factorization?",
+                    "options": [
+                        "Advanced Encryption Standard (AES)",
+                        "Data Encryption Standard (DES)",
+                        "RSA (Rivest-Shamir-Adleman)",
+                        "Blowfish Symmetric Cipher"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "Which symmetric encryption algorithm is considered the global gold standard today for securing sensitive data?",
+                    "options": [
+                        "Blowfish Symmetric Block Cipher",
+                        "Data Encryption Standard (DES)",
+                        "Advanced Encryption Standard (AES)",
+                        "RC4 Stream Cipher"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "What is the primary cryptographic purpose of a 'Salt' in password hashing algorithms?",
+                    "options": [
+                        "To encrypt the password using a secondary key",
+                        "To prevent dictionary and precomputed rainbow table attacks",
+                        "To compress the hashed string for efficient indexing",
+                        "To verify the transmission integrity over untrusted networks"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What type of active network attack involves capturing and subsequently re-transmitting authentication packets?",
+                    "options": [
+                        "Man-in-the-Middle (MitM) Attack",
+                        "Replay Attack",
+                        "Distributed Denial of Service (DDoS)",
+                        "IP Address Spoofing"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What does the 'S' in HTTPS primarily stand for and secure via standard TLS deployment?",
+                    "options": [
+                        "Static - Protects static file directories",
+                        "Secure - Confirms endpoint encryption and identity validation",
+                        "Simple - Implies a lightweight protocol configuration",
+                        "Shielded - Represents active intrusion prevention systems"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which core cybersecurity concept asserts that users should only have the minimum privileges required to perform their jobs?",
+                    "options": [
+                        "Defense-in-Depth Paradigm",
+                        "Principle of Least Privilege (PoLP)",
+                        "Role-Based Access Segregation",
+                        "Zero-Trust Architecture"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What kind of malware encrypts system files and demands financial payment in exchange for the decryption key?",
+                    "options": [
+                        "Adware Spyware Bundles",
+                        "Rootkit Injection Shells",
+                        "Trojan Backdoor Exploits",
+                        "Ransomware"
+                    ],
+                    "correctOption": 3
+                },
+                {
+                    "text": "What is a 'Zero-Day' vulnerability in software security?",
+                    "options": [
+                        "A vulnerability that takes zero days to remediate once discovered",
+                        "A security flaw known to threat actors but has no official vendor patch",
+                        "An open port that accepts standard incoming null packet commands",
+                        "An unauthenticated back door planted by the internal engineering team"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which extension protocol is designed to securely resolve domain names to IP addresses, mitigating DNS spoofing?",
+                    "options": [
+                        "DNSSEC (Domain Name System Security Extensions)",
+                        "HTTPS Secure Port Redirect",
+                        "LDAPS Active Directory Tunneling",
+                        "DNS TLS Encapsulated Stream"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "What are the three core principles represented by the CIA Triad in security management?",
+                    "options": [
+                        "Confidentiality, Integrity, Availability",
+                        "Control, Identification, Authentication",
+                        "Ciphertext, Intrusion, Auditing",
+                        "Compliance, Isolation, Accountability"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "Which default TCP port is standard for establishing secure SSH shell connections?",
+                    "options": [
+                        "Port 21 (FTP Control)",
+                        "Port 22 (SSH)",
+                        "Port 23 (Telnet)",
+                        "Port 80 (HTTP)"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which vulnerability exploits the inherent trust that a web application has in a user's authenticated browser?",
+                    "options": [
+                        "Cross-Site Scripting (XSS)",
+                        "Cross-Site Request Forgery (CSRF)",
+                        "Broken Access Control",
+                        "Insecure Direct Object Reference"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which vulnerability exploits the trust a user has in a website by injecting malicious scripts into trusted pages?",
+                    "options": [
+                        "Cross-Site Scripting (XSS)",
+                        "Cross-Site Request Forgery (CSRF)",
+                        "SQL Parameter Query Modification",
+                        "Server-Side Request Forgery"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "What is the primary operational purpose of a 'Honeypot' within a corporate network structure?",
+                    "options": [
+                        "To accelerate secure packet processing speeds",
+                        "To act as a decoy to attract, trap, and analyze malicious attacks",
+                        "To back up local directories onto off-site cloud vaults",
+                        "To distribute incoming web server workloads"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which protocol suite provides authentication and encryption for VPNs at the network layer (OSI Layer 3)?",
+                    "options": [
+                        "IPsec (Internet Protocol Security)",
+                        "SSL/TLS Encapsulation",
+                        "Point-to-Point Tunneling (PPTP)",
+                        "Secure Shell (SSH) Port Mapping"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "Which hashing algorithm is widely recommended for storing passwords securely due to its adjustable work factor?",
+                    "options": [
+                        "MD5 Message Digest",
+                        "SHA-1 Secure Hash Algorithm",
+                        "SHA-256 Crypto Hash",
+                        "bcrypt Hashing Algorithm"
+                    ],
+                    "correctOption": 3
+                },
+                {
+                    "text": "What is a phishing attack that specifically targets high-profile corporate executives called?",
+                    "options": [
+                        "Smishing Attack",
+                        "Spear Phishing",
+                        "Whaling",
+                        "Vishing Attack"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "Which command-line command or tool is widely used to capture and analyze network packets on Linux systems?",
+                    "options": [
+                        "netstat -an",
+                        "tcpdump",
+                        "traceroute",
+                        "iptables -L"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What is the primary role of a Certificate Authority (CA) in a Public Key Infrastructure (PKI)?",
+                    "options": [
+                        "To manage local firewall domain block lists",
+                        "To cryptographically validate identities and issue digital certificates",
+                        "To translate raw IP addresses into readable domain ciphers",
+                        "To audit corporate software access license keys"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which authentication mechanism validates user credentials using two or more distinct verification categories?",
+                    "options": [
+                        "Single Sign-On (SSO) Portal",
+                        "Multi-Factor Authentication (MFA)",
+                        "Biometric Key Fingerprint",
+                        "Two-Way Cryptographic Handshake"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What type of attack coordinates massive volumes of traffic from distributed botnets to crash a target system?",
+                    "options": [
+                        "Man-in-the-Middle (MitM)",
+                        "Buffer Overflow",
+                        "Distributed Denial of Service (DDoS)",
+                        "Directory Traversal"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "Which access control model restricts access based on administrative profiles or job designations?",
+                    "options": [
+                        "Discretionary Access Control (DAC)",
+                        "Mandatory Access Control (MAC)",
+                        "Role-Based Access Control (RBAC)",
+                        "Attribute-Based Access Control (ABAC)"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "What is a buffer overflow vulnerability in system memory management?",
+                    "options": [
+                        "Allocating more memory to a buffer than the system has available",
+                        "Writing more data to a memory block than it can hold, overwriting adjacent spaces",
+                        "Encrypting memory sectors without administrative permissions",
+                        "Deleting data buffers before they can be completely written"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which secure protocol manages directory services securely, using encryption over SSL/TLS?",
+                    "options": [
+                        "LDAPS (Lightweight Directory Access Protocol Secure)",
+                        "SFTP Transfer Tunnel",
+                        "SNMP v3 Administration",
+                        "HTTPS Socket Redirect"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "What is the primary operational difference between 'Salting' and 'Peppering' password hashes?",
+                    "options": [
+                        "Salts are private keys, while Peppers are public keys",
+                        "Salts are stored in the database, whereas Peppers are kept in the application configuration",
+                        "Salts are generated statically, while Peppers are generated dynamically",
+                        "Salts compress hash strings, while Peppers double hash lengths"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which component of modern CPUs is targeted by hardware side-channel attacks like Spectre?",
+                    "options": [
+                        "Arithmetic Logic Unit (ALU)",
+                        "Speculative Execution Engine",
+                        "L1/L2 Cache Controllers",
+                        "Instruction Fetch Registry"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What is the default TCP port used for secure, encrypted HTTPS web traffic?",
+                    "options": [
+                        "Port 80 (HTTP)",
+                        "Port 443 (HTTPS)",
+                        "Port 8080 (Proxy)",
+                        "Port 8443 (Secure Alternate)"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "What does the security concept 'Defense-in-Depth' advocate for in system protection?",
+                    "options": [
+                        "Relying on a single, extremely powerful perimeter firewall",
+                        "Applying multiple layered security controls to protect critical assets",
+                        "Encrypting database tables with 1024-bit primary ciphers",
+                        "Hiding the physical location of server hardware racks"
+                    ],
+                    "correctOption": 1
+                }
+            ]
+        },
+        {
+            "examCategory": "DATABASE SYSTEMS",
+            "examTitle": "DBMS MID-TERM CORE ASSESSMENT (10 MCQ)",
+            "examType": "mcq",
+            "durationMinutes": 15,
+            "examPassword": "dbms123",
+            "releaseTime": "2026-05-27T12:00:00+05:30",
+            "questions": [
+                {
+                    "text": "What does ACID stand for in the context of database transaction management?",
+                    "options": [
+                        "Atomicity, Consistency, Isolation, Durability",
+                        "Association, Compliance, Integrity, Distributed",
+                        "Algorithm, Compilation, Isolation, Durability",
+                        "Auto-commit, Concurrency, Indexing, Delivery"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "Which SQL clause is strictly required to filter records after applying an aggregate GROUP BY function?",
+                    "options": [
+                        "WHERE clause",
+                        "HAVING clause",
+                        "FILTER clause",
+                        "SELECT clause"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which normal form specifically addresses multi-valued dependencies, preventing redundancy in complex models?",
+                    "options": [
+                        "First Normal Form (1NF)",
+                        "Third Normal Form (3NF)",
+                        "Boyce-Codd Normal Form (BCNF)",
+                        "Fourth Normal Form (4NF)"
+                    ],
+                    "correctOption": 3
+                },
+                {
+                    "text": "What is a primary key that consists of more than one column or attribute called?",
+                    "options": [
+                        "Candidate Key",
+                        "Foreign Key",
+                        "Composite Key",
+                        "Alternate Key"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "Which SQL JOIN returns all matching records plus all unmatched records from both tables?",
+                    "options": [
+                        "LEFT OUTER JOIN",
+                        "RIGHT OUTER JOIN",
+                        "FULL OUTER JOIN",
+                        "INNER JOIN"
+                    ],
+                    "correctOption": 2
+                },
+                {
+                    "text": "Which concurrency control phenomenon occurs when a transaction reads data that has been modified by another concurrent transaction but not committed yet?",
+                    "options": [
+                        "Dirty Read",
+                        "Non-repeatable Read",
+                        "Phantom Read",
+                        "Lost Update"
+                    ],
+                    "correctOption": 0
+                },
+                {
+                    "text": "What index structure is most commonly deployed in relational databases to optimize fast range search queries?",
+                    "options": [
+                        "Hash Table Index",
+                        "B+ Tree Index",
+                        "Binary Search Tree",
+                        "Red-Black Tree"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "In transaction management, which SQL command undoes all modifications performed in the current transaction block?",
+                    "options": [
+                        "COMMIT",
+                        "ROLLBACK",
+                        "SAVEPOINT",
+                        "REVOKE"
+                    ],
+                    "correctOption": 1
+                },
+                {
+                    "text": "Which SQL table constraint explicitly guarantees that no duplicate values are allowed in a specific field?",
+                    "options": [
+                        "NOT NULL",
+                        "FOREIGN KEY",
+                        "CHECK",
+                        "UNIQUE"
+                    ],
+                    "correctOption": 3
+                },
+                {
+                    "text": "What is a virtual table inside a relational database whose contents are defined by a stored query called?",
+                    "options": [
+                        "Index",
+                        "Stored Procedure",
+                        "View",
+                        "Trigger"
+                    ],
+                    "correctOption": 2
+                }
+            ]
+        }
+    ]
+}

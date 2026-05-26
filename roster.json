@@ -1,0 +1,14 @@
+{
+    "students": [
+        { "name": "Aarav Sharma", "passcode": "aarav123" },
+        { "name": "Diya Patel", "passcode": "diya2026" },
+        { "name": "Vihaan Reddy", "passcode": "vihaan99" },
+        { "name": "Ananya Iyer", "passcode": "ananya88" },
+        { "name": "Kabir Malhotra", "passcode": "kabir77" },
+        { "name": "Ishaan Gupta", "passcode": "ishaan55" },
+        { "name": "Riya Sen", "passcode": "riya101" },
+        { "name": "Arjun Verma", "passcode": "arjun22" },
+        { "name": "Meera Nair", "passcode": "meera44" },
+        { "name": "Sai Krishna", "passcode": "sai33" }
+    ]
+}

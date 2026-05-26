@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureExam Monitor AI | Advanced Biometric Exam Ingress</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS File -->
+    <link rel="stylesheet" href="static/style.css?v=1.0.3">
+</head>
+<body>
+    <!-- Canvas Matrix Rain Background -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Cyber Glowing Orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- STAGE 1: INGRESS BIOMETRIC LOGIN SCREEN -->
+    <div id="login-screen" class="login-screen-wrapper">
+        <section class="card login-card glass animate-modal">
+            <div class="card-header border-cyan">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <h2 class="terminal-title"><i class="fa-solid fa-terminal"></i> SECURE_EXAM_INGRESS.EXE</h2>
+            </div>
+            
+            <div class="card-body">
+                <div class="login-brand">
+                    <i class="fa-solid fa-shield-halved login-shield"></i>
+                    <h2>SECURE<span class="highlight">LOGIN</span> AI</h2>
+                    <p>BIOMETRIC EXAM ACCESS SHIELD</p>
+                </div>
+                
+                <form id="ingress-form" autocomplete="off" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="ingress-username">
+                            <i class="fa-solid fa-user-shield"></i> CANDIDATE IDENTIFIER (Username)
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="text" id="ingress-username" placeholder="Type candidate identity name..." required autocomplete="off">
+                            <span class="input-scanner"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ingress-password">
+                            <i class="fa-solid fa-key"></i> SECURE CIPHER KEY (Passcode)
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="password" id="ingress-password" placeholder="Type secure access key..." required autocomplete="off">
+                            <span class="input-scanner"></span>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="action-buttons">
+                        <button type="submit" id="btn-ingress-login" class="btn btn-primary btn-glow" style="width: 100%; justify-content: center;">
+                            <i class="fa-solid fa-fingerprint"></i> VERIFY & ENTER EXAM
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Ingress Warning Banners -->
+                <div id="ingress-alert-strip" class="alert-strip text-center mt-4">
+                    <span class="alert-glow"></span>
+                    <span id="ingress-alert-text">INGRESS SHIELD ENGAGED. AWAITING BIOMETRIC SIGNATURE.</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- STAGE 2: PROCTORING EXAM WORKSPACE (Hidden by default) -->
+    <div id="exam-screen" class="exam-workspace-wrapper hidden">
+        <div class="exam-workspace">
+            
+            <!-- Left Sidebar Navigation -->
+            <aside class="sidebar glass">
+                <div class="profile-section">
+                    <div class="avatar-wrapper">
+                        <i class="fa-solid fa-user-ninja avatar-icon"></i>
+                        <span class="online-indicator"></span>
+                    </div>
+                    <div class="profile-details">
+                        <h3 id="student-name-display">Candidate #8493</h3>
+                        <p class="profile-id">ID: SECURE-STD-109</p>
+                        <span class="badge badge-active"><i class="fa-solid fa-lock"></i> SECURE CHANNEL</span>
+                    </div>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active"><i class="fa-solid fa-pen-clip"></i> Exam Terminal</a>
+                    <a href="#" id="btn-sidebar-logout" class="nav-item nav-logout" style="color: var(--neon-red); border-left-color: transparent;"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
+                </nav>
+
+                <div class="scheduled-exams-widget">
+                    <h4><i class="fa-solid fa-calendar-days"></i> SCHEDULED EXAMS</h4>
+                    <div id="scheduled-exams-list" class="scheduled-list">
+                        <div class="no-exams-msg"><i class="fa-solid fa-calendar-xmark"></i> No test available</div>
+                    </div>
+                </div>
+
+
+                
+                <div class="sidebar-footer">
+                    <p>Biometric Exam Shield v9.1</p>
+                </div>
+            </aside>
+
+            <!-- Center Exam Terminal -->
+            <main class="exam-terminal glass">
+                <header class="exam-header">
+                    <div class="exam-title-area">
+                        <span id="exam-category-badge" class="badge badge-cyber">CYBERSECURITY</span>
+                        <h2>MID-TERM CORE ASSESSMENT</h2>
+                    </div>
+                    
+                    <div class="timer-widget">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                        <div class="timer-display">
+                            <span class="timer-label">SHIELD ACTIVE</span>
+                            <span id="countdown-timer" class="timer-value">15:00</span>
+                        </div>
+                    </div>
+                </header>
+
+                <div id="proctor-alert-strip" class="alert-strip">
+                    <span class="alert-glow"></span>
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span id="proctor-alert-text">SECURE EXAMINATION PORTAL ACTIVE. MONITORING RHYTHM IN PROGRESS.</span>
+                </div>
+
+                <!-- Empty "No Active Exam Scheduled" Workspace Radar -->
+                <div id="exam-terminal-empty-state" class="empty-state-wrapper glass hidden">
+                    <div class="radar-container">
+                        <div class="radar-sweep"></div>
+                        <div class="radar-grid"></div>
+                    </div>
+                    <h3>AWAITING EXAM SCHEDULE DISPATCH</h3>
+                    <div id="radar-release-countdown" class="radar-countdown-text">EXAM RELEASES IN: 00:00:00</div>
+                    <p id="radar-release-desc">No active assessment is currently scheduled for your candidate profile. Please wait for the system controller to release the sheet.</p>
+                </div>
+
+                <div class="question-container">
+                    <div class="question-header">
+                        <span id="question-number" class="question-index">QUESTION 1 OF 3</span>
+                        <div class="carousel-nav-dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    
+                    <p id="question-text" class="question-text">
+                        Explain how a Man-in-the-Middle (MitM) attack can be executed on a local network and outline three proctor measures to mitigate it.
+                    </p>
+
+                    <!-- Subjective Answering Sheet Area -->
+                    <div id="subjective-wrapper" class="answer-wrapper">
+                        <label for="answer-textarea"><i class="fa-solid fa-keyboard"></i> WRITE YOUR RESPONSE (ANSWER AUTO-SAVED)</label>
+                        <textarea id="answer-textarea" placeholder="Type your response statement here. Timings are evaluated dynamically by proctor engine. Selecting or pasting text is locked..." required></textarea>
+                        <div class="answer-wordcount">
+                            <span id="char-counter">0 Characters Typed</span>
+                            <span id="inactivity-indicator" class="text-green"><i class="fa-solid fa-circle-check"></i> Active</span>
+                        </div>
+                    </div>
+
+                    <!-- MCQ Options Selection Area -->
+                    <div id="mcq-wrapper" class="answer-wrapper hidden">
+                        <label><i class="fa-solid fa-list-check"></i> SELECT THE BEST RESPONSE</label>
+                        <div id="mcq-options-list" class="mcq-options-list">
+                            <!-- Dynamically populated glowing options cards -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exam-actions">
+                    <button id="btn-prev" class="btn btn-secondary" disabled>
+                        <i class="fa-solid fa-arrow-left-long"></i> PREVIOUS QUESTION
+                    </button>
+                    <button id="btn-next" class="btn btn-secondary">
+                        NEXT QUESTION <i class="fa-solid fa-arrow-right-long"></i>
+                    </button>
+                    <button id="btn-submit" class="btn btn-primary btn-glow">
+                        <i class="fa-solid fa-circle-check"></i> SUBMIT EXAM SHEET
+                    </button>
+                </div>
+            </main>
+
+            <!-- Right AI Proctor Diagnostics Panel -->
+            <section class="proctor-panel glass">
+                <div class="panel-header-proctor">
+                    <h3><i class="fa-solid fa-microchip"></i> AI PROCTOR COGNITIVE SHIELD</h3>
+                    <span class="pulse-proctor"></span>
+                </div>
+
+                <div class="panel-body-proctor">
+                    <div class="gauge-section">
+                        <div class="gauge-container">
+                            <svg class="radial-gauge" viewBox="0 0 100 100">
+                                <circle class="gauge-track" cx="50" cy="50" r="40" fill="transparent" stroke-width="6"></circle>
+                                <circle id="suspicion-circle" class="gauge-fill" cx="50" cy="50" r="40" fill="transparent" stroke-dasharray="251.2" stroke-dashoffset="251.2" stroke-width="6" transform="rotate(-90 50 50)"></circle>
+                            </svg>
+                            <div class="gauge-overlay">
+                                <span id="suspicion-score-text" class="score-num">0</span>
+                                <span class="score-label">SUSPICION LEVEL</span>
+                            </div>
+                        </div>
+                        
+                        <div class="confidence-bar-section">
+                            <div class="confidence-info">
+                                <span>Human Biometric Match Confidence</span>
+                                <span id="confidence-percentage" class="text-green">100%</span>
+                            </div>
+                            <div class="confidence-track">
+                                <div id="confidence-fill" class="confidence-fill bg-neon-green" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="proctor-grid">
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-gauge-high"></i> TYPING SPEED</span>
+                            <h4 id="tel-speed">0 WPM</h4>
+                        </div>
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-wave-square"></i> JITTER VARIANCE</span>
+                            <h4 id="tel-jitter">0 ms</h4>
+                        </div>
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-hourglass-half"></i> NAT. PAUSES</span>
+                            <h4 id="tel-pauses">0</h4>
+                        </div>
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-delete-left"></i> CORRECTIONS</span>
+                            <h4 id="tel-backspaces">0</h4>
+                        </div>
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-window-restore"></i> TAB SWITCHES</span>
+                            <h4 id="tel-tabswitches" class="text-neon-cyan">0</h4>
+                        </div>
+                        <div class="telemetry-card">
+                            <span class="tel-label"><i class="fa-solid fa-copy"></i> BLOCKED PASTES</span>
+                            <h4 id="tel-pastes" class="text-neon-red">0</h4>
+                        </div>
+                    </div>
+
+                    <div class="graph-section">
+                        <h4><i class="fa-solid fa-chart-line"></i> REAL-TIME BIOMETRIC OSCILLOSCOPE</h4>
+                        <div class="canvas-wrapper">
+                            <canvas id="waveform-canvas"></canvas>
+                            <span class="canvas-grid-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="supervisor-feed-section">
+                        <h4><i class="fa-solid fa-terminal"></i> LIVE PROCTOR SUPERVISOR AUDIT</h4>
+                        <div id="audit-feed-console" class="audit-feed-console">
+                            <p class="feed-line line-info">[SYSTEM] AI cognitive shields enabled...</p>
+                            <p class="feed-line line-info">[SYSTEM] Focus tracking active...</p>
+                            <p class="feed-line line-info">[SYSTEM] Copy-paste interception live...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Exam Results Modal Overlay -->
+    <div id="results-modal" class="modal-overlay">
+        <div class="modal-card glass animate-modal">
+            <div class="modal-header">
+                <i class="fa-solid fa-shield-halved cyber-shield"></i>
+                <h2>EXAM SUBMISSION RECEIPT</h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-score-table">
+                    <div class="score-row">
+                        <span>Questions Attempted:</span>
+                        <span id="modal-attempted-count" class="text-green">0 / 30</span>
+                    </div>
+                    <div id="modal-score-row" class="score-row hidden">
+                        <span>Scored Marks:</span>
+                        <span id="modal-score-count" class="text-neon-cyan">0 / 30</span>
+                    </div>
+                </div>
+
+                <button id="modal-btn-close" class="btn btn-primary btn-glow" style="width: 100%; justify-content: center;">
+                    <i class="fa-solid fa-right-from-bracket"></i> LOG OUT & CLOSE SESSION
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- STRIKE WARNING MODAL OVERLAY (Shown on strike 1 and 2) -->
+    <div id="suspicion-warning-overlay" class="modal-overlay">
+        <div class="modal-card glass animate-modal warning-strike-card">
+            <div class="modal-header border-orange">
+                <i class="fa-solid fa-triangle-exclamation cyber-shield warning-pulsing"></i>
+                <h2>PROCTOR SECURITY WARNING</h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-verdict status-warning">
+                    <i class="fa-solid fa-circle-exclamation warning-pulsing"></i>
+                    <div>
+                        <h3 id="warning-strike-title">SUSPICIOUS ACTIVITY REGISTERED</h3>
+                        <p id="warning-strike-desc">The proctoring system has flagged a security policy infraction (Strike X of 3). Focus losses, copy actions, and script signatures are prohibited.</p>
+                    </div>
+                </div>
+                
+                <p class="warning-alert-text">
+                    Continuing to switch tabs, paste text, or use automation tools will result in the **immediate termination and lock** of this examination assessment.
+                </p>
+
+                <button id="warning-btn-close" class="btn btn-warning btn-warning-glow">
+                    <i class="fa-solid fa-shield-halved"></i> ACKNOWLEDGE SECURITY PROTOCOL
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Script File -->
+    <script src="static/script.js"></script>
+</body>
+</html>
